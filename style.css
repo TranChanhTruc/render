@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+/* BANNER */
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.banner-text h1 {
+    font-size: 36px;
+}
+
+.banner-text button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+}
+
+.banner-img img {
+    width: 350px;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    border-top: 1px solid #ccc;
+}
